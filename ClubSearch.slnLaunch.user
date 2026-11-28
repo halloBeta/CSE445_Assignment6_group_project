@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ClubStatsWebService\\ClubStatsWebService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ClubSearchWeb\\ClubSearchWeb.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

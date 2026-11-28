@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Projects\Publish\ClubStatsWebService</_PublishTargetUrl>
+    <History>True|2026-11-16T06:47:30.6343148Z||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="App_Data/Clubs.xml">
+      <publishTime>11/15/2026 16:25:12</publishTime>
+    </File>
+    <File Include="bin/ClubStatsWebService.dll">
+      <publishTime>11/15/2026 23:47:30</publishTime>
+    </File>
+    <File Include="bin/ClubStatsWebService.pdb">
+      <publishTime>11/15/2026 23:47:30</publishTime>
+    </File>
+    <File Include="ClubStatsService.svc">
+      <publishTime>11/15/2026 16:25:03</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>11/15/2026 16:25:16</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sample club data for the Club Search application.
+     Read by ClubStatsService. Staff can add clubs here (or through the Staff page in A6). -->
+<Clubs>
+  <Club id="1">
+    <Name>Robotics Club</Name>
+    <Category>Engineering</Category>
+    <MemberCount>48</MemberCount>
+    <MeetingDay>Tuesday</MeetingDay>
+    <YearFounded>2012</YearFounded>
+  </Club>
+  <Club id="2">
+    <Name>Game Development Society</Name>
+    <Category>Technology</Category>
+    <MemberCount>72</MemberCount>
+    <MeetingDay>Thursday</MeetingDay>
+    <YearFounded>2015</YearFounded>
+  </Club>
+  <Club id="3">
+    <Name>Cybersecurity Club</Name>
+    <Category>Technology</Category>
+    <MemberCount>95</MemberCount>
+    <MeetingDay>Wednesday</MeetingDay>
+    <YearFounded>2016</YearFounded>
+  </Club>
+  <Club id="4">
+    <Name>AI and Machine Learning Club</Name>
+    <Category>Technology</Category>
+    <MemberCount>110</MemberCount>
+    <MeetingDay>Monday</MeetingDay>
+    <YearFounded>2019</YearFounded>
+  </Club>
+  <Club id="5">
+    <Name>Chess Club</Name>
+    <Category>Recreation</Category>
+    <MemberCount>30</MemberCount>
+    <MeetingDay>Friday</MeetingDay>
+    <YearFounded>2008</YearFounded>
+  </Club>
+  <Club id="6">
+    <Name>Hiking and Outdoors Club</Name>
+    <Category>Recreation</Category>
+    <MemberCount>64</MemberCount>
+    <MeetingDay>Saturday</MeetingDay>
+    <YearFounded>2010</YearFounded>
+  </Club>
+  <Club id="7">
+    <Name>Indian Students Association</Name>
+    <Category>Cultural</Category>
+    <MemberCount>150</MemberCount>
+    <MeetingDay>Friday</MeetingDay>
+    <YearFounded>2005</YearFounded>
+  </Club>
+  <Club id="8">
+    <Name>Korean Culture Club</Name>
+    <Category>Cultural</Category>
+    <MemberCount>58</MemberCount>
+    <MeetingDay>Wednesday</MeetingDay>
+    <YearFounded>2013</YearFounded>
+  </Club>
+  <Club id="9">
+    <Name>Pre-Med Society</Name>
+    <Category>Academic</Category>
+    <MemberCount>120</MemberCount>
+    <MeetingDay>Tuesday</MeetingDay>
+    <YearFounded>2004</YearFounded>
+  </Club>
+  <Club id="10">
+    <Name>Math Club</Name>
+    <Category>Academic</Category>
+    <MemberCount>25</MemberCount>
+    <MeetingDay>Thursday</MeetingDay>
+    <YearFounded>2011</YearFounded>
+  </Club>
+  <Club id="11">
+    <Name>Intramural Soccer Club</Name>
+    <Category>Sports</Category>
+    <MemberCount>80</MemberCount>
+    <MeetingDay>Sunday</MeetingDay>
+    <YearFounded>2009</YearFounded>
+  </Club>
+  <Club id="12">
+    <Name>Climbing Club</Name>
+    <Category>Sports</Category>
+    <MemberCount>40</MemberCount>
+    <MeetingDay>Monday</MeetingDay>
+    <YearFounded>2017</YearFounded>
+  </Club>
+</Clubs>

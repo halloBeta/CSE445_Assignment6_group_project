@@ -1,0 +1,7 @@
+C:\Projects\ClubStats\ClubStatsWebService\bin\ClubStatsWebService.dll.config
+C:\Projects\ClubStats\ClubStatsWebService\bin\ClubStatsWebService.dll
+C:\Projects\ClubStats\ClubStatsWebService\bin\ClubStatsWebService.pdb
+C:\Projects\ClubStats\ClubStatsWebService\obj\Debug\ClubStatsWebService.csproj.AssemblyReference.cache
+C:\Projects\ClubStats\ClubStatsWebService\obj\Debug\ClubStatsWebService.csproj.CoreCompileInputs.cache
+C:\Projects\ClubStats\ClubStatsWebService\obj\Debug\ClubStatsWebService.dll
+C:\Projects\ClubStats\ClubStatsWebService\obj\Debug\ClubStatsWebService.pdb

@@ -1,0 +1,7 @@
+C:\Projects\ClubStats\ClubSearchWeb\bin\ClubSearchWeb.dll.config
+C:\Projects\ClubStats\ClubSearchWeb\bin\ClubSearchWeb.dll
+C:\Projects\ClubStats\ClubSearchWeb\bin\ClubSearchWeb.pdb
+C:\Projects\ClubStats\ClubSearchWeb\obj\Debug\ClubSearchWeb.csproj.AssemblyReference.cache
+C:\Projects\ClubStats\ClubSearchWeb\obj\Debug\ClubSearchWeb.csproj.CoreCompileInputs.cache
+C:\Projects\ClubStats\ClubSearchWeb\obj\Debug\ClubSearchWeb.dll
+C:\Projects\ClubStats\ClubSearchWeb\obj\Debug\ClubSearchWeb.pdb

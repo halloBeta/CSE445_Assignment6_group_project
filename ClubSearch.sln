@@ -1,0 +1,28 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClubStatsWebService", "ClubStatsWebService\ClubStatsWebService.csproj", "{E01CCC46-6AE0-4111-9B50-EA5C63431C0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClubSearchWeb", "ClubSearchWeb\ClubSearchWeb.csproj", "{46EDC09D-C57C-498E-B2BD-33A500ED8AED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E01CCC46-6AE0-4111-9B50-EA5C63431C0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E01CCC46-6AE0-4111-9B50-EA5C63431C0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E01CCC46-6AE0-4111-9B50-EA5C63431C0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E01CCC46-6AE0-4111-9B50-EA5C63431C0B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46EDC09D-C57C-498E-B2BD-33A500ED8AED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46EDC09D-C57C-498E-B2BD-33A500ED8AED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46EDC09D-C57C-498E-B2BD-33A500ED8AED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46EDC09D-C57C-498E-B2BD-33A500ED8AED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
