@@ -52,6 +52,14 @@
     <Reference Include="System.Xml.Linq" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Connected Services\ClubSearchServiceReference\ClubSearchService.disco" />
+    <None Include="Connected Services\ClubSearchServiceReference\configuration91.svcinfo" />
+    <None Include="Connected Services\ClubSearchServiceReference\configuration.svcinfo" />
+    <None Include="Connected Services\ClubSearchServiceReference\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <Content Include="ClubSearchTryIt.aspx" />
     <Content Include="Default.aspx" />
     <Content Include="StaffStatsTryIt.aspx" />
     <Content Include="ClubStatsSearch.ascx" />
@@ -62,8 +70,30 @@
       <DependentUpon>Web.config</DependentUpon>
     </Content>
     <Content Include="Login.aspx" />
+    <None Include="Connected Services\ClubSearchServiceReference\ClubSearchService.wsdl" />
+    <None Include="Connected Services\ClubSearchServiceReference\ClubSearchService.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\ClubSearchServiceReference\ClubSearchService1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\ClubSearchServiceReference\ClubSearchService2.xsd">
+      <SubType>Designer</SubType>
+    </None>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="ClubSearchTryIt.aspx.cs">
+      <DependentUpon>ClubSearchTryIt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ClubSearchTryIt.aspx.designer.cs">
+      <DependentUpon>ClubSearchTryIt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\ClubSearchServiceReference\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
     <Compile Include="Default.aspx.cs">
       <DependentUpon>Default.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -96,16 +126,22 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Member\Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Staff\Web.config" />
+  </ItemGroup>
+  <ItemGroup>
     <ProjectReference Include="..\..\..\..\Documents\CSE445\Assignment5\PasswordHashLibrary\PasswordHashLibrary.csproj">
       <Project>{c0d70b50-8b65-4577-b750-2ce3571ed2cb}</Project>
       <Name>PasswordHashLibrary</Name>
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="Member\Web.config" />
+    <WCFMetadata Include="Connected Services\" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="Staff\Web.config" />
+    <WCFMetadataStorage Include="Connected Services\ClubSearchServiceReference\" />
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>

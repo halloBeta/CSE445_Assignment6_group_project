@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="07f2d7db-5a39-4fb0-afc7-47ea3363ad23" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="https://webstrarportal.fulton.asu.edu/sites/website27/Page1/ClubSearchService.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="ClubSearchService.disco" MetadataType="Disco" ID="a560dce8-c7c4-46d0-9d15-052c946ff6eb" SourceId="1" SourceUrl="http://webstrarportal.fulton.asu.edu/sites/website27/Page1/ClubSearchService.svc?disco" />
+    <MetadataFile FileName="ClubSearchService.wsdl" MetadataType="Wsdl" ID="7daacc93-17d5-4beb-a6cb-634fec8898a2" SourceId="1" SourceUrl="http://webstrarportal.fulton.asu.edu/sites/website27/Page1/ClubSearchService.svc?wsdl" />
+    <MetadataFile FileName="ClubSearchService.xsd" MetadataType="Schema" ID="33b835a9-1450-4883-9775-5040af436d6f" SourceId="1" SourceUrl="http://webstrarportal.fulton.asu.edu/sites/website27/Page1/ClubSearchService.svc?xsd=xsd0" />
+    <MetadataFile FileName="ClubSearchService1.xsd" MetadataType="Schema" ID="8769315b-89c6-4e20-b074-3221ae4e11ef" SourceId="1" SourceUrl="http://webstrarportal.fulton.asu.edu/sites/website27/Page1/ClubSearchService.svc?xsd=xsd1" />
+    <MetadataFile FileName="ClubSearchService2.xsd" MetadataType="Schema" ID="df4c15a3-b89f-460d-8fd3-a3d553dd5d03" SourceId="1" SourceUrl="http://webstrarportal.fulton.asu.edu/sites/website27/Page1/ClubSearchService.svc?xsd=xsd2" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>
