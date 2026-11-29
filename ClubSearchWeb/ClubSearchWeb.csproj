@@ -58,10 +58,11 @@
     <Content Include="Staff\Staff.aspx" />
     <Content Include="Web.config" />
     <Content Include="Web.Release.config">
-    <Content Include="Recommendation.aspx" />
-    <Content Include="Global.asax" />
       <DependentUpon>Web.config</DependentUpon>
     </Content>
+    <Content Include="Recommendation.aspx" />
+    <Content Include="Global.asax" />
+
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Default.aspx.cs">
@@ -96,8 +97,7 @@
     </Compile>
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-
+    </Compile>
     <Compile Include="IClubRecommendationService.cs" />
   </ItemGroup>
   <PropertyGroup>

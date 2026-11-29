@@ -23,9 +23,7 @@ namespace ClubSearchWeb
             string interest = txtInterest.Text.Trim(); // interest keyword
             // session state to save previous interest
             Session["PreviousInterest"] = interest;
-            // calling the service
-            ChannelFactory<IClubRecommendationService> factory = new ChannelFactory<IClubRecommendationService>("ClubRecommendationServiceEndpoint");
-
+        
             // Get the Service service URL
             string serviceUrl = ConfigurationManager.AppSettings["RecommendationServiceUrl"];
 
@@ -39,7 +37,7 @@ namespace ClubSearchWeb
             // Get the recommended clubs from the service
             string[] clubs = service.RecommendedClubs(interest);
             ((IClientChannel)service).Close();
-            factory.Close();
+            channelFactory.Close();
             //Display the saved interest
             lblRecommendations.Text = "Recommended Clubs:<br />";
 
