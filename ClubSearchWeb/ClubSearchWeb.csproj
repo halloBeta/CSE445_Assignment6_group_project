@@ -58,6 +58,8 @@
     <Content Include="Staff\Staff.aspx" />
     <Content Include="Web.config" />
     <Content Include="Web.Release.config">
+    <Content Include="Recommendation.aspx" />
+    <Content Include="Global.asax" />
       <DependentUpon>Web.config</DependentUpon>
     </Content>
   </ItemGroup>
@@ -85,6 +87,18 @@
     </Compile>
     <Compile Include="ClubStatsServiceProxy.cs" />
     <Compile Include="SearchHistory.cs" />
+    <Compile Include="Recommendation.aspx.cs">
+      <DependentUpon>Recommendation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Recommendation.aspx.designer.cs">
+      <DependentUpon>Recommendation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+
+    <Compile Include="IClubRecommendationService.cs" />
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
