@@ -1,16 +1,5 @@
-<%@ Page Language="C#" %>
-<script runat="server" language="C#">
-    protected void Page_Load(object sender, EventArgs e)
-    {
-        // Check if the user is logged in as a member
-        if (!User.Identity.IsAuthenticated ||
-            (string)Session["Role"] != "Member")
-        {
-            Response.Redirect("~/Login.aspx");
-            return;
-        }
-    }
-</script>
+<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Member.aspx.cs" Inherits="ClubSearchWeb.Member.Member" %>
+
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
