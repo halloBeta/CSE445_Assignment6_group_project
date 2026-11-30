@@ -67,6 +67,7 @@
     <Content Include="Signup_Captcha.ashx" />
     <Content Include="Signup.aspx" />
     <Content Include="Member\ChangePassword.aspx" />
+    <Content Include="Member\Member.aspx" />
 
 
   </ItemGroup>
@@ -112,7 +113,13 @@
     <Compile Include="Signup.aspx.designer.cs">
       <DependentUpon>Signup.aspx</DependentUpon>
     </Compile>
-
+    <Compile Include="Member\ChangePassword.aspx.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Member\ChangePassword.aspx.designer.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+    </Compile>
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
