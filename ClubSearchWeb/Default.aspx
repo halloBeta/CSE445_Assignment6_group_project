@@ -165,6 +165,36 @@
                  <td> <a href="Recommendation.aspx">TryIt</a></td>
              </tr>
 
+            <tr>
+                <td>Damian Valdiviezo</td>
+                <td>WCF Service (.svc)</td>
+                <td>SearchClubs</td>
+                <td><code>keyword</code> (string)</td>
+                <td><code>string[]</code></td>
+                <td>Searches student clubs using a keyword and returns matching club names.</td>
+                <td><a href="ClubSearchTryIt.aspx">TryIt</a></td>
+            </tr>
+
+            <tr>
+                <td>Damian Valdiviezo</td>
+                <td>DLL</td>
+                <td>PasswordHasher.HashPassword</td>
+                <td><code>password</code> (string)</td>
+                <td><code>string</code> (SHA-256 hash)</td>
+                <td>Hashes passwords before they are stored and is used during authentication and password changes.</td>
+                <td><a href="Login.aspx">TryIt</a></td>
+            </tr>
+
+            <tr>
+                <td>Damian Valdiviezo</td>
+                <td>Session State</td>
+                <td>Save / Read / Clear Username</td>
+                <td><code>username</code> (string)</td>
+                <td><code>string</code> / void</td>
+                <td>Stores a username temporarily in ASP.NET Session state and allows it to be read or cleared.</td>
+                <td><a href="Login.aspx">TryIt</a></td>
+            </tr>
+
             <%-- Teammates: add your component rows here in the same format. --%>
         </table>
 
