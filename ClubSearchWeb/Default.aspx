@@ -137,6 +137,34 @@
                 <td>Saves the last 5 clubs viewed in <code>Session["RecentClubSearches"]</code> so staff can go back to them.</td>
                 <td><a href="StaffStatsTryIt.aspx#controlTryIt">TryIt</a></td>
             </tr>
+            <tr>
+                <td>Christian Wilburn</td>
+                <td>WCF Service(.svc)</td>
+                <td>RecommendedClubs</td>
+                <td>string interest</td>
+                <td>string[]</td>
+                <td>Displays recommended clubs based on student interests.</td>
+                <td> <a href="Recommendation.aspx">TryIt</a></td>
+            </tr>
+            <tr>
+                 <td>Christian Wilburn</td>
+                 <td>Global.asax</td>
+                 <td>Application Start</td>
+                 <td>object sender, EventArgs e</td>
+                 <td>void</td>
+                 <td>The initializer of the recommened counter.</td>
+                 <td> <a href="Recommendation.aspx">TryIt</a></td>
+             </tr>
+             <tr>
+                 <td>Christian Wilburn</td>
+                 <td>Session State</td>
+                 <td>Previous Interest</td>
+                 <td>string interest</td>
+                 <td>string</td>
+                 <td>Remembers and saves the user's previous interest.</td>
+                 <td> <a href="Recommendation.aspx">TryIt</a></td>
+             </tr>
+
             <%-- Teammates: add your component rows here in the same format. --%>
         </table>
 
