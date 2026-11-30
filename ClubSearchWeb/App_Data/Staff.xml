@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Staff accounts for the Club Search application.
+     Only the administrator adds staff accounts.
+     Format matches Login.aspx.cs: each account is a <Staff> element with
+     <Username> and <Password>, and the password is stored as the SHA-256 hash
+     produced by PasswordHashLibrary.PasswordHasher.HashPassword (lowercase hex).
+     TA account for grading: username TA, password Cse445!  -->
+<StaffAccounts>
+  <Staff>
+    <Username>TA</Username>
+    <Password>d85b22f0890f5e82d76967037156f2a0bf779bcd44123bd5a2fa7ab299a289d6</Password>
+  </Staff>
+</StaffAccounts>
