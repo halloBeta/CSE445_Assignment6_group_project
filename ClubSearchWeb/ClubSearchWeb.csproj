@@ -49,6 +49,7 @@
     <Reference Include="System.Web.Extensions" />
     <Reference Include="System.Xml" />
     <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Default.aspx" />
@@ -62,6 +63,11 @@
     </Content>
     <Content Include="Recommendation.aspx" />
     <Content Include="Global.asax" />
+    <Content Include="App_Data\Member.xml" />
+    <Content Include="Signup_Captcha.ashx" />
+    <Content Include="Signup.aspx" />
+    <Content Include="Member\ChangePassword.aspx" />
+
 
   </ItemGroup>
   <ItemGroup>
@@ -99,6 +105,14 @@
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
     <Compile Include="IClubRecommendationService.cs" />
+    <Compile Include="Signup.aspx.cs">
+      <DependentUpon>Signup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Signup.aspx.designer.cs">
+      <DependentUpon>Signup.aspx</DependentUpon>
+    </Compile>
+
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
