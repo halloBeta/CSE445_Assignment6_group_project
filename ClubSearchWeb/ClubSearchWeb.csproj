@@ -52,6 +52,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="Default.aspx" />
+    <Content Include="App_Data\Staff.xml" />
     <Content Include="StaffStatsTryIt.aspx" />
     <Content Include="ClubStatsSearch.ascx" />
     <Content Include="Member\Member.aspx" />
