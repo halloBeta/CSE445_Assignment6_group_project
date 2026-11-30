@@ -74,8 +74,8 @@
     <Content Include="Recommendation.aspx" />
     <Content Include="Global.asax" />
     <Content Include="App_Data\Member.xml" />
-    <Content Include="Signup_Captcha.ashx" />
-    <Content Include="Signup.aspx" />
+    <Content Include="Member\Signup_Captcha.ashx" />
+    <Content Include="Member\Signup.aspx" />
     <Content Include="Member\ChangePassword.aspx" />
     <Content Include="Member\Member.aspx" />
 
@@ -139,11 +139,11 @@
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
     <Compile Include="IClubRecommendationService.cs" />
-    <Compile Include="Signup.aspx.cs">
+    <Compile Include="Member\Signup.aspx.cs">
       <DependentUpon>Signup.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Signup.aspx.designer.cs">
+    <Compile Include="Member\Signup.aspx.designer.cs">
       <DependentUpon>Signup.aspx</DependentUpon>
     </Compile>
     <Compile Include="Member\ChangePassword.aspx.cs">

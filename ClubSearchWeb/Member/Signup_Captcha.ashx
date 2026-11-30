@@ -50,7 +50,7 @@ public class Captcha : IHttpHandler, IRequiresSessionState
 
             // Prevent the browser from saving an old captcha image in cache
             context.Response.Cache.SetCacheability(HttpCacheability.NoCache);
-            context.Response.Cache.SetNostore();
+            context.Response.Cache.SetNoStore();
 
             // send the image to the response
          

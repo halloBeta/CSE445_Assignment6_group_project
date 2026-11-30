@@ -25,7 +25,7 @@ namespace ClubSearchWeb
 
             // Clear the old captcha and load a new one
             Session.Remove("CaptchaCode");
-            imgCaptcha.ImageUrl = "~/SignUp_Captcha.ashx?refresh="
+            imgCaptcha.ImageUrl = "~/Member/Signup_Captcha.ashx?refresh="
                 + Guid.NewGuid().ToString("N");
 
             // Check the captcha

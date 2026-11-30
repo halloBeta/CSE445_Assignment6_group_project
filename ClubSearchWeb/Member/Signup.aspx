@@ -32,7 +32,7 @@
                 <tr>
                     <td><b>Captcha:</b></td>
                     <td>
-                        <asp:Image ID="imgCaptcha" runat="server" ImageUrl="~/Signup_Captcha.ashx"  />
+                        <asp:Image ID="imgCaptcha" runat="server" ImageUrl="~/Member/Signup_Captcha.ashx"  />
                     </td>
                 </tr>
                 <tr>
